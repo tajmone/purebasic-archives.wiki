@@ -4,7 +4,9 @@ This Wiki is an online reference for the PureBASIC language. It is not aimed at 
 
 The Wiki is open to contributions by any GitHub users: you can either edit its page online, through GH’s web interface, or by cloning the Wiki locally (it’s just a Git repo).
 
-# External Links
+External Links
+==============
 
-- [PureBASIC Website](http://www.purebasic.com/) | [Documentation](http://www.purebasic.com/documentation/index.html)
-- [PureBASIC -- WikiPedia](https://en.wikipedia.org/wiki/PureBasic)
+-   [PureBASIC Website](http://www.purebasic.com/) | [Documentation](http://www.purebasic.com/documentation/index.html)
+-   [PureBASIC – WikiPedia](https://en.wikipedia.org/wiki/PureBasic)
+
