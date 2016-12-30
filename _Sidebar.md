@@ -1,1 +1,6 @@
-Custom sidebar created through GH Wiki WebUI.
+## Sections
+
+- [PureLibraries](PureLibraries)
+- [PureBASIC SDK](SDK "PureBASIC Software Developement Kit")
+
+
