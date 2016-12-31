@@ -8,8 +8,8 @@ PureBASIC ships with its own SDK (Software Development Kit), located in the `/sd
 <!-- #toc -->
 -   [PureBASIC SDK Directory Tree](#purebasic-sdk-directory-tree)
     -   [PB 5.51 for Windows:](#pb-551-for-windows)
-    -   [PureBASIC 5.51 for Linux:](#purebasic-551-for-linux)
-    -   [PureBASIC 5.51 for Mac OS X:](#purebasic-551-for-mac-os-x)
+    -   [PB 5.51 for Linux:](#pb-551-for-linux)
+    -   [PB 5.51 for Mac OS X:](#pb-551-for-mac-os-x)
 
 <!-- /toc -->
 
@@ -162,8 +162,8 @@ PB 5.51 for Windows:
                     Simple_DEBUG.c
                     StringMultiply.c
 
-PureBASIC 5.51 for Linux:
--------------------------
+PB 5.51 for Linux:
+------------------
 
     purebasic
     |
@@ -254,8 +254,8 @@ PureBASIC 5.51 for Linux:
                 glibc.pbl
                 README
 
-PureBASIC 5.51 for Mac OS X:
-----------------------------
+PB 5.51 for Mac OS X:
+---------------------
 
     /PureBasic/
     |
