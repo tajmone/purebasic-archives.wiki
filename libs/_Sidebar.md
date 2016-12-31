@@ -4,7 +4,7 @@
 - __Database__:
     + [__PostgreSQL__ (libpq)](libpq)
     + [__SQLite__](SQLite)
-- [Scintilla](Scintilla "Scintilla source code editing component")
+- [__Scintilla__](Scintilla "Scintilla source code editing component")
 - [__RegEx__ (PCRE)](PCRE "RegularExpression")
 
 ## [Wiki Home](Home "Back to Wiki Homepage")

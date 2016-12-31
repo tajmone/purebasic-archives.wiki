@@ -71,12 +71,12 @@ Unfortunately, PureBASIC documentation doesn’t mention which version of the li
 
 A “`(?)`” in this table indicates that the version number provided is not 100% confirmed (it might be desumed from the links provided in PureBASIC’s documentation, which sometimes point to a specific version of a library).
 
-|     library      | version |  released  |             description             |
-|------------------|---------|------------|-------------------------------------|
-| [libpq](libpq)   | 8.4 (?) |            | PostgreSQL database (ORDBMS)        |
-| [PCRE](PCRE)     | 8.30    | 2012-02-04 | Perl-Compatible Regular Expressions |
-| Scintilla        | 3.4.2   | 2014-05-22 | Source code editing component       |
-| [SQLite](SQLite) | 3.13.0  | 2016-05-18 | SQLite database (RDBMS)             |
+|        library         | version |  released  |             description             |
+|------------------------|---------|------------|-------------------------------------|
+| [libpq](libpq)         | 8.4 (?) |            | PostgreSQL database (ORDBMS)        |
+| [PCRE](PCRE)           | 8.30    | 2012-02-04 | Perl-Compatible Regular Expressions |
+| [Scintilla](Scintilla) | 3.4.2   | 2014-05-22 | Source code editing component       |
+| [SQLite](SQLite)       | 3.13.0  | 2016-05-18 | SQLite database (RDBMS)             |
 
 A full list of third party components used by PureBASIC can be found in the licenses files:
 
