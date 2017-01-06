@@ -44,8 +44,6 @@ Current version of Scintilla is 3.7.2 (2016/12/30):
 
 From the History page you might download the source package containing the documentation for the version of Scintilla that ships with PureBASIC.
 
-### Knowing PB Scintilla Version
-
 There are no known hacks to display which version of Scintilla component is used by the current PureBASIC release — Scintilla doesn’t offer any function to query for version number, nor any constants are present with such info.
 
 The only way of knowing which version of Scintilla is being used by PureBASIC is from PureBASIC History page (also available ins PB Help):
