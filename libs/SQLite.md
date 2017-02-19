@@ -1,4 +1,4 @@
-    PureBASIC 5.50
+    PureBASIC 5.51
     SQLite version: 3.13.0 (2016-05-18)
 
 SQLite

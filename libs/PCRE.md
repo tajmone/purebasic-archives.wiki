@@ -1,4 +1,4 @@
-    PureBASIC 5.50
+    PureBASIC 5.51
     PCRE version: 8.30 (2012-02-04)
 
 PCRE — Perl-Compatible Regular Expressions
